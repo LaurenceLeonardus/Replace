@@ -11,6 +11,7 @@ primary_region = 'ams'
 
 [env]
   NODE_ENV = 'production'
+  INQUIRY_RECIPIENT = 'replace.laurence@gmail.com'
 
 [http_service]
   internal_port = 3000
